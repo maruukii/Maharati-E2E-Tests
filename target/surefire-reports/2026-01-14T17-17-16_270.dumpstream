@@ -1,0 +1,4 @@
+# Created at 2026-01-14T17:17:16.619
+Boot Manifest-JAR contains absolute paths in classpath 'D:\uni\5GL\Test Log\Maharati-E2E-Tests\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+
