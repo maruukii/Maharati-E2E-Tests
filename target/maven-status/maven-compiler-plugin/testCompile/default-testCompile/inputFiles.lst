@@ -1,8 +1,8 @@
-C:\Users\moham\Desktop\5GL\Test Log\exam\src\test\java\com\example\ExtentReport\ExtentManager.java
-C:\Users\moham\Desktop\5GL\Test Log\exam\src\test\java\com\example\StepDefinitions\LogoutStep.java
-C:\Users\moham\Desktop\5GL\Test Log\exam\src\test\java\com\example\StepDefinitions\ProfileEditSteps.java
-C:\Users\moham\Desktop\5GL\Test Log\exam\src\test\java\com\example\StepDefinitions\EventCreationSteps.java
-C:\Users\moham\Desktop\5GL\Test Log\exam\src\test\java\com\example\CucumberRunner.java
-C:\Users\moham\Desktop\5GL\Test Log\exam\src\test\java\com\example\Base\TestBase.java
-C:\Users\moham\Desktop\5GL\Test Log\exam\src\test\java\com\example\StepDefinitions\LoginSteps.java
-C:\Users\moham\Desktop\5GL\Test Log\exam\src\test\java\com\example\StepDefinitions\Hooks.java
+D:\uni\5GL\Test Log\Maharati-E2E-Tests\src\test\java\com\example\Base\TestBase.java
+D:\uni\5GL\Test Log\Maharati-E2E-Tests\src\test\java\com\example\ExtentReport\ExtentManager.java
+D:\uni\5GL\Test Log\Maharati-E2E-Tests\src\test\java\com\example\StepDefinitions\LogoutStep.java
+D:\uni\5GL\Test Log\Maharati-E2E-Tests\src\test\java\com\example\CucumberRunner.java
+D:\uni\5GL\Test Log\Maharati-E2E-Tests\src\test\java\com\example\StepDefinitions\ProfileEditSteps.java
+D:\uni\5GL\Test Log\Maharati-E2E-Tests\src\test\java\com\example\StepDefinitions\Hooks.java
+D:\uni\5GL\Test Log\Maharati-E2E-Tests\src\test\java\com\example\StepDefinitions\LoginSteps.java
+D:\uni\5GL\Test Log\Maharati-E2E-Tests\src\test\java\com\example\StepDefinitions\EventCreationSteps.java
